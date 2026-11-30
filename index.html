@@ -3,356 +3,208 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rossettini Prime | Criação de sites e landing pages</title>
-<meta name="description" content="Rossettini Prime: criação de sites e landing pages, social media, edição audiovisual e automação de processos. Transformando empresas em marcas.">
+<meta name="theme-color" content="#080b12">
+<title>Rossettini Prime | Soluções para desenvolver seu negócio</title>
+<meta name="description" content="A Rossettini Prime ajuda profissionais e empresas a fortalecer marcas, organizar processos e desenvolver negócios com estratégia, comunicação e tecnologia.">
 <meta property="og:title" content="Rossettini Prime | Transformando empresas em marcas.">
-<meta property="og:description" content="Sites e landing pages profissionais que fortalecem sua marca.">
+<meta property="og:description" content="Estratégia, criatividade e tecnologia para construir, organizar e desenvolver negócios.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0a0c10">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230a0c10'/><text x='16' y='22' font-size='15' font-weight='800' text-anchor='middle' fill='%232f6bff' font-family='Arial'>RP</text></svg>">
 <style>
-:root{--bg:#0a0c10;--panel:#12151c;--panel2:#181c25;--line:#252a36;--text:#fff;--muted:#a8b0c0;--blue:#2f6bff;--blue2:#5b8cff;--r:14px}
+:root{--bg:#080b12;--surface:#101622;--surface2:#151e2d;--line:#263248;--white:#f7f9ff;--muted:#aab5c8;--blue:#3474ff;--blue2:#82aaff;--max:1120px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{background:var(--bg);color:var(--text);font:400 1rem/1.65 "Segoe UI",Inter,system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:hidden}
-a{color:inherit;text-decoration:none}ul,ol{list-style:none}
-:focus-visible{outline:2px solid var(--blue2);outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--blue);padding:8px 14px;border-radius:8px;z-index:100}.skip:focus{left:8px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.container{width:min(1160px,100% - 40px);margin-inline:auto}
-h1,h2,h3{line-height:1.12;letter-spacing:-.02em}
-h1{font-size:clamp(2.2rem,5.4vw,4rem);font-weight:800}
-h1 em{font-style:normal;color:var(--blue2)}
-h2{font-size:clamp(1.7rem,3.4vw,2.6rem);font-weight:800}
-h3{font-size:1.2rem;font-weight:700}
-.section{padding:clamp(64px,9vw,110px) 0}
-.head{max-width:720px;margin-bottom:44px}.head p{color:var(--muted);margin-top:12px}
-.kicker{color:var(--blue2);font-weight:600;font-size:.82rem;letter-spacing:.14em;margin-bottom:18px}
-
-/* header */
-.header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(10,12,16,.78);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
-.header.scrolled{border-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;font-size:.9rem}
-.brand-rp{display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,var(--blue),#1c3fa8);letter-spacing:0}
-.menu{display:flex;align-items:center;gap:28px}
-.menu a:not(.btn){color:var(--muted);font-size:.95rem;transition:color .2s}.menu a:not(.btn):hover{color:#fff}
-.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;flex-direction:column;justify-content:center;gap:6px;align-items:center}
-.burger span{width:24px;height:2px;background:#fff;transition:.3s}
-.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
-.burger[aria-expanded=true] span:nth-child(2){opacity:0}
-.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 26px;border-radius:10px;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
-.btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 28px -8px rgba(47,107,255,.7)}
-.btn-primary:hover{transform:translateY(-2px);background:#4378ff;box-shadow:0 12px 34px -8px rgba(47,107,255,.9)}
-.btn-ghost{border-color:var(--line);background:rgba(255,255,255,.03)}.btn-ghost:hover{border-color:var(--blue2);transform:translateY(-2px)}
-.btn-sm{padding:10px 20px;font-size:.92rem}.btn-lg{padding:18px 40px;font-size:1.1rem}
-.link{color:var(--blue2);font-weight:600}.link:hover{text-decoration:underline}
-
-/* hero */
-.hero{padding:150px 0 90px;background:radial-gradient(900px 500px at 80% 20%,rgba(47,107,255,.16),transparent 70%)}
-.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
-.lead{color:var(--muted);font-size:1.12rem;margin:22px 0 32px;max-width:540px}
-.actions{display:flex;flex-wrap:wrap;gap:14px}
-.hero-visual{position:relative;min-height:380px}
-.glow{position:absolute;inset:10% 5%;background:radial-gradient(circle,rgba(47,107,255,.35),transparent 65%);filter:blur(30px)}
-.laptop{position:absolute;left:0;top:30px;width:84%}
-.screen{aspect-ratio:16/10;background:var(--panel);border:6px solid #2a2f3b;border-radius:14px 14px 0 0;padding:10px;overflow:hidden}
-.base{height:12px;background:linear-gradient(#2a2f3b,#171a21);border-radius:0 0 14px 14px;width:112%;margin-left:-6%}
-.phone{position:absolute;right:0;bottom:0;width:30%;aspect-ratio:9/18;background:var(--panel);border:5px solid #2a2f3b;border-radius:22px;padding:10px;box-shadow:0 20px 50px rgba(0,0,0,.5);animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-10px)}}
-.m-bar{display:flex;gap:4px;margin-bottom:8px}.m-bar i{width:6px;height:6px;border-radius:50%;background:#3a4050}
-.m-hero{height:46%;border-radius:8px;background:linear-gradient(135deg,var(--blue),#0e1f5c 70%)}.m-hero.small{height:35%}
-.m-row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}.m-row b{height:34px;border-radius:6px;background:var(--panel2);border:1px solid var(--line)}
-.m-line{height:7px;border-radius:4px;background:var(--line);margin-top:10px}.m-line.short{width:60%}
-.m-btn{height:22px;border-radius:6px;background:var(--blue);margin-top:14px}
-
-/* cards */
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:linear-gradient(180deg,var(--panel),#0f1218);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;gap:14px;transition:transform .3s,border-color .3s,box-shadow .3s}
-.card:hover{transform:translateY(-4px);border-color:rgba(91,140,255,.55);box-shadow:0 18px 40px -20px rgba(47,107,255,.5)}
-.card p{color:var(--muted)}.card .link{margin-top:auto}
-.main-card{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;padding:40px;border-color:rgba(91,140,255,.4);background:radial-gradient(600px 300px at 0 0,rgba(47,107,255,.18),transparent 70%),var(--panel)}
-.main-card .icon,.main-card h3,.main-card p{grid-column:1}.main-card h3{font-size:1.7rem}
-.main-card .ticks{grid-column:2;grid-row:1/5;align-self:center}.main-card .btn{grid-column:1;justify-self:start;margin-top:8px}
-.icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(47,107,255,.14);border:1px solid rgba(91,140,255,.35)}
-.icon svg{width:24px;height:24px;fill:none;stroke:var(--blue2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.ticks li{padding:11px 0 11px 30px;border-bottom:1px solid var(--line);position:relative}
-.ticks li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:6px;border-left:2px solid var(--blue2);border-bottom:2px solid var(--blue2);transform:rotate(-45deg)}
-
-/* portfolio */
-.portfolio{background:linear-gradient(180deg,transparent,rgba(47,107,255,.07),transparent)}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.project{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
-.project:hover{transform:translateY(-6px);border-color:var(--blue2)}
-.shot{position:relative;aspect-ratio:16/10;padding:14px;background:var(--panel2)}
-.shot .m-hero{height:50%}
-.s-barber .m-hero{background:linear-gradient(135deg,#1b1b1b,#6b4a2b)}
-.s-rest .m-hero{background:linear-gradient(135deg,#8a2f12,#e08a2e)}
-.s-moda .m-hero{background:linear-gradient(135deg,#111,#555 60%,#bdbdbd)}
-.tag-ill{position:absolute;right:10px;top:10px;font-size:.7rem;background:rgba(0,0,0,.6);padding:3px 9px;border-radius:99px;color:var(--muted)}
-.shot-img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.p-body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
-.p-body p{color:var(--muted);font-size:.96rem}.p-body .btn{align-self:flex-start;margin-top:auto}
-.cat{color:var(--blue2);font-size:.85rem;font-weight:600}
-
-/* about */
-.about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
-.about p{color:var(--muted);margin-top:18px}
-.pillars{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.pillars li{padding:26px 20px;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:10px;background:var(--panel)}
-
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative}
-.steps::before{content:"";position:absolute;left:24px;right:24px;top:24px;height:2px;background:linear-gradient(90deg,var(--blue),var(--line))}
-.steps li{position:relative}.steps h3{margin:18px 0 8px}.steps p{color:var(--muted);font-size:.95rem}
-.n{position:relative;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--bg);border:2px solid var(--blue);font-weight:800;box-shadow:0 0 22px rgba(47,107,255,.5)}
-
-/* cta */
-.cta{text-align:center;padding:clamp(48px,7vw,84px) 24px;border:1px solid rgba(91,140,255,.4);border-radius:22px;background:radial-gradient(600px 300px at 50% 0,rgba(47,107,255,.28),transparent 70%),var(--panel)}
-.cta p{color:var(--muted);margin:16px auto 32px;max-width:520px}
-.socials{display:flex;justify-content:center;gap:18px;margin-top:28px;flex-wrap:wrap}.socials a{color:var(--muted)}.socials a:hover{color:#fff}
-
-/* footer */
-.footer{border-top:1px solid var(--line);padding-top:48px}
-.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
-.foot p{color:var(--muted);margin-top:12px}
-.foot nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:flex-start;color:var(--muted)}.foot nav a:hover{color:#fff}
-.copy{text-align:center;color:var(--muted);font-size:.85rem;padding:32px 20px}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .2s}
-.wa-float:hover{transform:scale(1.08)}.wa-float svg{width:28px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
-
-/* reveal */
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
-
-@media(max-width:960px){
- .hero-grid,.about{grid-template-columns:1fr}.hero-visual{min-height:340px;max-width:520px}
- .services,.projects{grid-template-columns:1fr 1fr}.main-card{grid-template-columns:1fr}
- .main-card .ticks{grid-column:1;grid-row:auto}.steps{grid-template-columns:1fr 1fr}.steps::before{display:none}
- .burger{display:flex}
- .menu{position:fixed;inset:72px 0 auto;flex-direction:column;align-items:stretch;gap:0;padding:12px 20px 24px;background:rgba(10,12,16,.97);border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .35s;visibility:hidden}
- .menu.open{transform:none;visibility:visible}
- .menu a:not(.btn){padding:14px 4px;border-bottom:1px solid var(--line);font-size:1.05rem}.menu-cta{margin-top:16px}
-}
-@media(max-width:620px){
- .services,.projects,.steps,.pillars{grid-template-columns:1fr}.hero{padding-top:120px}
- .actions .btn{width:100%}.main-card{padding:28px}.hero-visual{min-height:300px}
-}
-@media(prefers-reduced-motion:reduce){
- html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
- .reveal{opacity:1;transform:none}
-}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--bg);color:var(--white);font:400 16px/1.7 Inter,"Segoe UI",Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:min(var(--max),calc(100% - 44px));margin:auto}
+section{padding:94px 0}
+h1,h2,h3{line-height:1.13;letter-spacing:-.035em}
+h1{font-size:clamp(2.65rem,6vw,5rem);font-weight:820;max-width:850px}
+h2{font-size:clamp(2rem,4vw,3.1rem);font-weight:780}
+h3{font-size:1.28rem}
+p{color:var(--muted)}
+.kicker{color:var(--blue2);font-size:.77rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase;margin-bottom:17px}
+.accent{color:var(--blue2)}
+.section-head{max-width:750px;margin-bottom:43px}
+.section-head p{margin-top:15px;font-size:1.04rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:9px;font-weight:750;border:1px solid transparent;transition:.2s}
+.btn-primary{background:var(--blue);box-shadow:0 10px 30px #245de944}
+.btn-primary:hover{background:#5188ff;transform:translateY(-2px)}
+.btn-outline{border-color:#52617a;background:#ffffff08}
+.btn-outline:hover{border-color:var(--blue2);background:#3474ff12}
+header{position:fixed;z-index:30;inset:0 0 auto;background:#080b12e8;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font-size:.86rem;font-weight:850;letter-spacing:.1em}
+.brand-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:9px;background:linear-gradient(135deg,#3474ff,#173c9d);font-weight:900;letter-spacing:-.04em}
+.nav-links{display:flex;align-items:center;gap:23px;color:#c0c9d8;font-size:.9rem}
+.nav-links a:hover{color:white}
+.menu-toggle{display:none;background:none;border:0;color:white;font-size:1.6rem}
+.hero{padding:166px 0 100px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 25%,#245bd532,transparent 38%),linear-gradient(180deg,#0c1424 0%,var(--bg) 100%)}
+.hero:after{content:"";position:absolute;width:570px;height:570px;border:1px solid #3474ff20;border-radius:50%;right:-230px;top:95px;box-shadow:0 0 0 55px #3474ff08,0 0 0 110px #3474ff05;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center;position:relative;z-index:1}
+.hero h1 em{font-style:normal;color:var(--blue2)}
+.hero-copy{font-size:1.12rem;max-width:640px;margin:24px 0 30px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-note{margin-top:25px;font-size:.86rem;color:#8795ac}
+.hero-art{min-height:400px;display:grid;place-items:center;position:relative}
+.art-glow{position:absolute;width:330px;height:330px;background:#2868ff55;filter:blur(85px);border-radius:50%}
+.art-card{position:relative;width:min(100%,430px);padding:28px;border:1px solid #6d91d64d;border-radius:18px;background:linear-gradient(145deg,#19263be8,#0d1422f2);box-shadow:0 30px 90px #0009;transform:rotate(-3deg)}
+.art-top{display:flex;justify-content:space-between;border-bottom:1px solid #ffffff1b;padding-bottom:17px;margin-bottom:22px;font-size:.75rem;font-weight:800;letter-spacing:.12em}
+.art-label{color:#a9c3ff;background:#3474ff25;padding:4px 8px;border-radius:20px;font-size:.65rem}
+.art-title{font-size:1.55rem;font-weight:800;line-height:1.15;max-width:270px}
+.art-card p{font-size:.85rem;margin:12px 0 22px}
+.art-lines{display:grid;gap:10px}.art-lines i{height:8px;border-radius:8px;background:#2a3a53}.art-lines i:first-child{width:100%;background:linear-gradient(90deg,#3474ff,#82aaff)}.art-lines i:nth-child(2){width:78%}.art-lines i:nth-child(3){width:89%}
+.art-blocks{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:23px}.art-blocks span{height:56px;border:1px solid #ffffff18;border-radius:8px;background:#ffffff08}
+.hero-stamp{position:absolute;right:-4px;bottom:20px;padding:11px 14px;border:1px solid #ffffff22;border-radius:9px;background:#101a2c;color:#dce7ff;font-size:.78rem}
+.intro{background:#0c111b;border-block:1px solid #ffffff0c}
+.intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:68px;align-items:start}
+.intro-title{font-size:clamp(2rem,4vw,3.1rem);font-weight:850;line-height:1.08;letter-spacing:-.05em}
+.intro-copy p+p{margin-top:16px}
+.values{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}
+.values span{padding:7px 12px;border:1px solid var(--line);border-radius:30px;color:#d9e4f8;font-size:.82rem}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.pillar{padding:28px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(155deg,#151f30,#0e1420);min-height:275px}
+.num{font-size:.78rem;color:var(--blue2);font-weight:850;letter-spacing:.13em}
+.pillar h3{font-size:1.55rem;margin:24px 0 12px}
+.pillar p{font-size:.95rem}
+.pillar ul{margin-top:18px;padding-top:15px;border-top:1px solid #ffffff14;color:#d4deef;font-size:.88rem}
+.pillar li{margin:5px 0}
+.solutions{background:linear-gradient(180deg,#0b101a,#0e1624 50%,#080b12)}
+.service-list{display:grid;gap:14px}
+.service{display:grid;grid-template-columns:58px 1fr;gap:20px;padding:25px 27px;border:1px solid var(--line);border-radius:13px;background:#111a28}
+.service-icon{width:48px;height:48px;border-radius:11px;display:grid;place-items:center;background:#3474ff20;border:1px solid #3474ff55;color:#9bb9ff;font-size:1.25rem;font-weight:800}
+.service h3{margin:2px 0 8px}
+.service p{max-width:850px;font-size:.96rem}
+.service-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+.service-meta span{font-size:.76rem;color:#a9c3ff;background:#3474ff17;border:1px solid #3474ff35;padding:4px 9px;border-radius:30px}
+.audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.audience-grid>div>p:not(.kicker){margin-top:17px}
+.audience-list{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.audience-list div{padding:16px;border:1px solid var(--line);border-radius:9px;background:#101622;color:#dce5f5;font-size:.93rem}
+.audience-list b{color:var(--blue2);margin-right:7px}
+.method{background:#0c111b}
+.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.method-step{border-top:1px solid #40516c;padding-top:19px}
+.method-step b{font-size:.76rem;color:var(--blue2);letter-spacing:.12em}
+.method-step h3{margin:14px 0 8px}
+.method-step p{font-size:.91rem}
+.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.faq{padding:23px;border:1px solid var(--line);border-radius:11px;background:#101622}
+.faq h3{font-size:1.04rem;margin-bottom:9px}
+.faq p{font-size:.92rem}
+.cta{padding:72px 28px;text-align:center;border:1px solid #4d75c955;border-radius:19px;background:radial-gradient(ellipse at 50% 0,#3474ff35,transparent 65%),#111a28}
+.cta h2{max-width:760px;margin:auto}
+.cta p{max-width:620px;margin:17px auto 27px}
+footer{padding:45px 0 24px;border-top:1px solid #ffffff15}
+.footer-top{display:flex;justify-content:space-between;gap:28px;align-items:flex-start}
+.footer-top p{margin-top:11px}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap;color:#aab5c8;font-size:.88rem}
+.footer-links a:hover{color:white}
+.copyright{text-align:center;color:#77849a;font-size:.8rem;border-top:1px solid #ffffff12;margin-top:35px;padding-top:20px}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:20;background:#20c96b;color:#06150c;font-weight:800;padding:12px 17px;border-radius:40px;box-shadow:0 10px 30px #0008}
+.reveal{opacity:0;transform:translateY(17px);transition:.6s}.reveal.show{opacity:1;transform:none}
+@media(max-width:900px){.hero-grid,.intro-grid,.audience-grid{grid-template-columns:1fr}.hero-art{min-height:340px}.pillars{grid-template-columns:1fr}.method-grid{grid-template-columns:1fr 1fr}.nav-links{gap:13px}}
+@media(max-width:660px){section{padding:72px 0}.container{width:calc(100% - 34px)}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 22px 24px;background:#080b12;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links a{padding:7px 0}.nav-links .btn{margin-top:8px}.hero{padding:130px 0 75px}.hero-grid{gap:20px}.hero-art{min-height:300px}.art-card{padding:21px}.hero-stamp{right:0;bottom:0}.service{grid-template-columns:44px 1fr;gap:14px;padding:20px}.service-icon{width:42px;height:42px}.audience-list,.method-grid,.faq-list{grid-template-columns:1fr}.footer-top{flex-direction:column}.hero-actions .btn{width:100%}.brand{font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#inicio">Ir para o conteúdo</a>
-
-<header class="header" id="topo">
-  <div class="container nav">
-    <!-- Para usar a logo oficial, troque este bloco por <img src="img/logo.png" alt="Rossettini Prime"> -->
-    <a href="#inicio" class="brand" aria-label="Rossettini Prime - início"><span class="brand-rp">RP</span><span class="brand-name">ROSSETTINI PRIME</span></a>
-    <nav id="menu" class="menu" aria-label="Principal">
-      <a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
-      <a href="#contato" class="btn btn-primary btn-sm menu-cta" data-whatsapp>Fale conosco</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
-
+<header><div class="container nav">
+<a class="brand" href="#inicio"><span class="brand-mark">RP</span><span>ROSSETTINI PRIME</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav class="nav-links" id="navLinks" aria-label="Menu principal">
+<a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#atuacao">Atuação</a><a href="#solucoes">Soluções</a><a href="#processo">Como trabalhamos</a><a href="#duvidas">Dúvidas</a><a class="btn btn-primary" href="#contato">Fale conosco</a>
+</nav></div></header>
 <main>
-<section class="hero" id="inicio">
-  <div class="container hero-grid">
-    <div class="hero-text">
-      <p class="kicker">SOLUÇÕES DIGITAIS PARA O SEU NEGÓCIO</p>
-      <h1>Transformamos sua <em>presença digital</em> em <em>oportunidades.</em></h1>
-      <p class="lead">Criamos sites e landing pages profissionais que fortalecem sua marca, apresentam seus serviços e ajudam sua empresa a conquistar novas oportunidades no digital.</p>
-      <div class="actions">
-        <a href="#contato" class="btn btn-primary" data-whatsapp>Quero criar meu site</a>
-        <a href="#portfolio" class="btn btn-ghost">Conheça nossos projetos</a>
-      </div>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-      <div class="glow"></div>
-      <div class="laptop"><div class="screen"><div class="m-bar"><i></i><i></i><i></i></div><div class="m-hero"></div><div class="m-row"><b></b><b></b><b></b></div></div><div class="base"></div></div>
-      <div class="phone"><div class="m-hero small"></div><div class="m-line"></div><div class="m-line short"></div><div class="m-btn"></div></div>
-    </div>
-  </div>
-</section>
+<section class="hero" id="inicio"><div class="container hero-grid">
+<div><p class="kicker">CONSULTORIA · COMUNICAÇÃO · TECNOLOGIA</p>
+<h1>Seu negócio merece mais do que soluções isoladas. Merece <em>evoluir por inteiro.</em></h1>
+<p class="hero-copy">A Rossettini Prime ajuda profissionais e empresas a fortalecer sua presença no mercado, organizar sua operação e desenvolver novas possibilidades. Unimos estratégia, criatividade e tecnologia para transformar necessidades em soluções práticas.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#solucoes">Conheça o que fazemos ↗</a><a class="btn btn-outline" href="#sobre">Conheça a RP</a></div>
+<p class="hero-note">Transformando empresas em marcas.</p></div>
+<div class="hero-art" aria-label="Composição visual da Rossettini Prime"><div class="art-glow"></div><div class="art-card">
+<div class="art-top"><span>ROSSETTINI PRIME</span><span class="art-label">SOLUÇÕES INTEGRADAS</span></div>
+<div class="art-title">Estratégia para direcionar. Tecnologia para transformar.</div>
+<p>Construir. Organizar. Desenvolver.</p><div class="art-lines"><i></i><i></i><i></i></div><div class="art-blocks"><span></span><span></span><span></span></div>
+</div><div class="hero-stamp">Transformando empresas em marcas.</div></div>
+</div></section>
 
-<section class="section" id="servicos">
-  <div class="container">
-    <div class="head"><h2>Soluções para cada etapa da sua marca</h2><p>Do site à rotina da empresa, tudo pensado para o seu negócio.</p></div>
-    <div class="services">
-      <article class="card main-card">
-        <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-        <h3>Criação de Sites e Landing Pages</h3>
-        <p>Desenvolvemos sites modernos, responsivos e personalizados para apresentar sua empresa, valorizar sua marca e criar uma presença digital profissional.</p>
-        <ul class="ticks">
-          <li>Sites institucionais</li><li>Landing pages para captação de contatos</li><li>Páginas de apresentação de serviços</li><li>Sites para restaurantes, barbearias e lojas</li><li>Páginas responsivas para computadores, tablets e celulares</li>
-        </ul>
-        <a href="#contato" class="btn btn-primary" data-whatsapp="Olá! Quero informações sobre criação de sites e landing pages.">Solicitar informações</a>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></div>
-        <h3>Social Media</h3>
-        <p>Criamos conteúdos estratégicos para fortalecer a identidade da sua marca e melhorar sua comunicação com o público.</p>
-        <a class="link" href="#contato" data-whatsapp="Olá! Quero informações sobre Social Media.">Solicitar informações</a>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M17 10l4-2v8l-4-2"/></svg></div>
-        <h3>Audiovisual e Edição</h3>
-        <p>Editamos vídeos e produzimos materiais audiovisuais que ajudam sua empresa a comunicar ideias, apresentar produtos e valorizar sua presença digital.</p>
-        <a class="link" href="#contato" data-whatsapp="Olá! Quero informações sobre Audiovisual e Edição.">Solicitar informações</a>
-      </article>
-      <article class="card">
-        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div>
-        <h3>Automação de Processos</h3>
-        <p>Desenvolvemos soluções para simplificar tarefas repetitivas, organizar processos e melhorar a eficiência da operação.</p>
-        <a class="link" href="#contato" data-whatsapp="Olá! Quero informações sobre Automação de Processos.">Solicitar informações</a>
-      </article>
-    </div>
-  </div>
-</section>
+<section class="intro" id="sobre"><div class="container intro-grid">
+<div><p class="kicker">QUEM SOMOS</p><div class="intro-title">Apoiamos negócios que querem dar o <span class="accent">próximo passo.</span></div></div>
+<div class="intro-copy">
+<p>A Rossettini Prime é uma empresa de consultoria e soluções empresariais. Nosso trabalho é compreender o funcionamento de cada negócio e desenvolver soluções que contribuam para sua apresentação, organização e crescimento.</p>
+<p>Sabemos que administrar um negócio envolve muito mais do que oferecer um bom produto ou serviço. É preciso comunicar seu valor, atrair e atender clientes, organizar tarefas, acompanhar informações e tomar decisões.</p>
+<p>É nesse conjunto de necessidades que atuamos. Em vez de oferecer respostas prontas, buscamos entender cada realidade e conectar as ferramentas, estratégias e melhorias que fazem sentido para aquele momento.</p>
+<p>Nosso propósito é tornar a evolução dos negócios mais clara, estruturada e possível.</p>
+<div class="values"><span>Estratégia</span><span>Criatividade</span><span>Tecnologia</span><span>Organização</span><span>Personalização</span></div>
+</div></div></section>
 
-<section class="section portfolio" id="portfolio">
-  <div class="container">
-    <div class="head"><h2>Projetos que transformam ideias em experiências digitais.</h2><p>Conheça alguns dos projetos desenvolvidos pela Rossettini Prime.</p></div>
-    <div class="projects">
-      <!-- Para usar capturas reais: troque o bloco .shot por <img class="shot-img" src="img/barbearia.jpg" alt="Prévia do site da barbearia" loading="lazy"> -->
-      <article class="project">
-        <div class="shot s-barber" role="img" aria-label="Mockup ilustrativo do site de barbearia"><span class="tag-ill">Prévia ilustrativa</span><div class="m-bar"><i></i><i></i><i></i></div><div class="m-hero"></div><div class="m-row"><b></b><b></b><b></b></div></div>
-        <div class="p-body"><span class="cat">Barbearia</span><h3>Barbearia</h3>
-          <p>Projeto de site para barbearia, desenvolvido para apresentar o negócio, seus serviços e sua identidade visual em uma experiência digital moderna.</p>
-          <a class="btn btn-primary btn-sm" href="https://gab395.github.io/Barber/" target="_blank" rel="noopener noreferrer">Visitar projeto<span class="sr"> (abre em nova aba)</span></a></div>
-      </article>
-      <article class="project">
-        <div class="shot s-rest" role="img" aria-label="Mockup ilustrativo do site do restaurante Bendito Tempero"><span class="tag-ill">Prévia ilustrativa</span><div class="m-bar"><i></i><i></i><i></i></div><div class="m-hero"></div><div class="m-row"><b></b><b></b><b></b></div></div>
-        <div class="p-body"><span class="cat">Restaurante</span><h3>Bendito Tempero</h3>
-          <p>Projeto de site para restaurante, pensado para valorizar sua identidade, apresentar o estabelecimento e facilitar o acesso às informações do negócio.</p>
-          <a class="btn btn-primary btn-sm" href="https://gab395.github.io/restaurante/" target="_blank" rel="noopener noreferrer">Visitar projeto<span class="sr"> (abre em nova aba)</span></a></div>
-      </article>
-      <article class="project">
-        <div class="shot s-moda" role="img" aria-label="Mockup ilustrativo da loja virtual de moda"><span class="tag-ill">Prévia ilustrativa</span><div class="m-bar"><i></i><i></i><i></i></div><div class="m-hero"></div><div class="m-row"><b></b><b></b><b></b></div></div>
-        <div class="p-body"><span class="cat">Moda / Loja virtual</span><h3>Moda</h3>
-          <p>Projeto de loja virtual de moda, com proposta visual urbana e foco na apresentação de produtos e na experiência de navegação.</p>
-          <a class="btn btn-primary btn-sm" href="https://gab395.github.io/moda/" target="_blank" rel="noopener noreferrer">Visitar projeto<span class="sr"> (abre em nova aba)</span></a></div>
-      </article>
-    </div>
-  </div>
-</section>
+<section id="atuacao"><div class="container">
+<div class="section-head"><p class="kicker">NOSSA FORMA DE ATUAR</p><h2>Três pilares. Um objetivo: fazer seu negócio avançar.</h2><p>As necessidades de uma empresa estão conectadas. Por isso, organizamos nossa atuação em três frentes que podem ser desenvolvidas separadamente ou em conjunto.</p></div>
+<div class="pillars">
+<article class="pillar"><span class="num">01 / CONSTRUIR</span><h3>Apresentar e posicionar.</h3><p>Ajudamos seu negócio a construir uma presença profissional, comunicar melhor seus diferenciais e transmitir confiança ao público.</p><ul><li>Presença digital e sites</li><li>Identidade e comunicação visual</li><li>Conteúdo e divulgação</li></ul></article>
+<article class="pillar"><span class="num">02 / ORGANIZAR</span><h3>Estruturar e simplificar.</h3><p>Trabalhamos para tornar a rotina mais organizada, melhorar o controle das informações e reduzir etapas manuais que consomem tempo.</p><ul><li>Organização de processos</li><li>Controles e sistemas</li><li>Automações e fluxos de trabalho</li></ul></article>
+<article class="pillar"><span class="num">03 / DESENVOLVER</span><h3>Planejar e evoluir.</h3><p>Identificamos oportunidades, analisamos necessidades e construímos caminhos para aprimorar a atuação e preparar os próximos passos do negócio.</p><ul><li>Consultoria e planejamento</li><li>Estratégias de comunicação</li><li>Melhoria e desenvolvimento</li></ul></article>
+</div></div></section>
 
-<section class="section" id="sobre">
-  <div class="container about">
-    <div><h2>Mais do que serviços digitais. Soluções para sua marca.</h2>
-      <p>A Rossettini Prime reúne soluções digitais para empresas que desejam fortalecer sua presença, melhorar sua comunicação e otimizar seus processos. Nosso objetivo é compreender as necessidades de cada negócio e desenvolver soluções alinhadas aos seus objetivos.</p></div>
-    <ul class="pillars">
-      <li><b>Estratégia</b></li><li><b>Criatividade</b></li><li><b>Tecnologia</b></li><li><b>Personalização</b></li>
-    </ul>
-  </div>
-</section>
+<section class="solutions" id="solucoes"><div class="container">
+<div class="section-head"><p class="kicker">NOSSAS SOLUÇÕES</p><h2>O que podemos desenvolver junto com você.</h2><p>Cada serviço parte de uma necessidade concreta. Conheça nossas áreas de atuação e entenda como elas podem contribuir para o dia a dia e os objetivos da sua empresa.</p></div>
+<div class="service-list">
+<article class="service"><div class="service-icon">01</div><div><h3>Sites e presença digital</h3><p>Planejamos e desenvolvemos sites institucionais, landing pages e páginas de apresentação para que sua empresa tenha um espaço profissional na internet. Estruturamos as informações, organizamos os serviços, pensamos na experiência de navegação e adaptamos a apresentação para celulares e computadores. O objetivo é facilitar que as pessoas conheçam seu negócio, entendam o que você oferece e encontrem um caminho para entrar em contato.</p><div class="service-meta"><span>Sites institucionais</span><span>Landing pages</span><span>Páginas de serviços</span></div></div></article>
+<article class="service"><div class="service-icon">02</div><div><h3>Identidade visual e materiais de comunicação</h3><p>A comunicação visual influencia a forma como as pessoas percebem uma marca. Desenvolvemos materiais que ajudam a manter uma apresentação coerente e profissional, respeitando o posicionamento e as características de cada negócio. Isso pode incluir peças digitais, materiais de divulgação, apresentações e elementos de apoio à comunicação da empresa.</p><div class="service-meta"><span>Materiais gráficos</span><span>Peças digitais</span><span>Apresentações</span></div></div></article>
+<article class="service"><div class="service-icon">03</div><div><h3>Social media e conteúdo</h3><p>Apoiamos a comunicação da marca nas redes sociais por meio da criação e organização de conteúdos. O trabalho busca dar mais consistência à presença digital, apresentar serviços e produtos com clareza e manter uma comunicação alinhada à identidade do negócio. As ações são pensadas de acordo com o público, os objetivos e a realidade de cada empresa.</p><div class="service-meta"><span>Planejamento de conteúdo</span><span>Artes para redes sociais</span><span>Comunicação de marca</span></div></div></article>
+<article class="service"><div class="service-icon">04</div><div><h3>Audiovisual e edição</h3><p>O conteúdo em vídeo pode aproximar uma marca do seu público e tornar uma mensagem mais clara e envolvente. Trabalhamos com edição e preparação de materiais audiovisuais para apresentar serviços, produtos, ideias e conteúdos institucionais, sempre considerando o formato e o canal em que serão utilizados.</p><div class="service-meta"><span>Edição de vídeos</span><span>Conteúdo audiovisual</span><span>Materiais institucionais</span></div></div></article>
+<article class="service"><div class="service-icon">05</div><div><h3>Sistemas, controles e organização</h3><p>Quando informações ficam espalhadas ou tarefas dependem de controles manuais, a rotina pode se tornar mais difícil de acompanhar. Desenvolvemos soluções de organização e acompanhamento, como planilhas estruturadas, dashboards e ferramentas digitais, para centralizar informações, visualizar indicadores e apoiar a gestão das atividades.</p><div class="service-meta"><span>Controles operacionais</span><span>Dashboards</span><span>Organização de informações</span></div></div></article>
+<article class="service"><div class="service-icon">06</div><div><h3>Automação de processos</h3><p>Identificamos tarefas repetitivas e oportunidades de conectar etapas do trabalho. A partir disso, desenvolvemos automações para apoiar atividades como comunicação, lembretes, organização de solicitações e atualização de informações. A intenção é reduzir trabalho operacional desnecessário, diminuir esquecimentos e liberar tempo para atividades que exigem atenção humana.</p><div class="service-meta"><span>Fluxos automatizados</span><span>Integração de ferramentas</span><span>Rotinas de atendimento</span></div></div></article>
+<article class="service"><div class="service-icon">07</div><div><h3>Consultoria e desenvolvimento empresarial</h3><p>Nem sempre o desafio de um negócio se resolve com uma ferramenta. Em muitos casos, é necessário entender processos, identificar gargalos, rever prioridades e planejar melhorias. A RP apoia esse olhar sobre o negócio, ajudando a organizar problemas, avaliar possibilidades e estruturar iniciativas de acordo com os objetivos definidos.</p><div class="service-meta"><span>Análise de necessidades</span><span>Planejamento</span><span>Melhoria de processos</span></div></div></article>
+</div></div></section>
 
-<section class="section steps-sec" id="como-funciona">
-  <div class="container">
-    <div class="head"><h2>Como funciona</h2></div>
-    <ol class="steps">
-      <li><span class="n">1</span><h3>Entendimento</h3><p>Conhecemos o negócio, os objetivos e as necessidades do cliente.</p></li>
-      <li><span class="n">2</span><h3>Planejamento</h3><p>Definimos a estrutura e a direção visual da solução.</p></li>
-      <li><span class="n">3</span><h3>Desenvolvimento</h3><p>Construímos o projeto e realizamos os ajustes necessários.</p></li>
-      <li><span class="n">4</span><h3>Entrega</h3><p>Apresentamos o resultado final e orientamos o cliente sobre a utilização.</p></li>
-    </ol>
-  </div>
-</section>
+<section><div class="container audience-grid">
+<div><p class="kicker">PARA QUEM TRABALHAMOS</p><h2>Negócios diferentes precisam de soluções diferentes.</h2><p>Atuamos ao lado de profissionais autônomos, prestadores de serviços e empresas que desejam profissionalizar sua presença, organizar sua rotina ou estruturar novas oportunidades de desenvolvimento.</p><p>Atendemos diferentes segmentos. O ponto de partida não é o ramo de atividade, mas compreender o que o negócio precisa melhorar e qual solução pode contribuir de verdade.</p></div>
+<div class="audience-list"><div><b>↗</b>Profissionais autônomos</div><div><b>↗</b>Psicólogos e terapeutas</div><div><b>↗</b>Nutricionistas e saúde</div><div><b>↗</b>Pequenas empresas</div><div><b>↗</b>Comércio e restaurantes</div><div><b>↗</b>Prestadores de serviços</div><div><b>↗</b>Negócios em crescimento</div><div><b>↗</b>Empresas estabelecidas</div></div>
+</div></section>
 
-<section class="section" id="contato">
-  <div class="container cta">
-    <h2>Seu próximo projeto começa aqui.</h2>
-    <p>Vamos conversar sobre o que sua empresa precisa para fortalecer sua presença digital?</p>
-    <a class="btn btn-primary btn-lg" href="#" data-whatsapp>Vamos conversar</a>
-    <ul class="socials" id="socials" aria-label="Redes sociais"></ul>
-  </div>
-</section>
+<section class="method" id="processo"><div class="container">
+<div class="section-head"><p class="kicker">COMO TRABALHAMOS</p><h2>Da necessidade à solução, com cada etapa bem definida.</h2><p>Um processo próximo e organizado para que a solução seja construída com entendimento, alinhamento e clareza.</p></div>
+<div class="method-grid">
+<article class="method-step"><b>ETAPA 01</b><h3>Escutamos e entendemos</h3><p>Conhecemos o negócio, a rotina, as dificuldades e os resultados que você deseja alcançar.</p></article>
+<article class="method-step"><b>ETAPA 02</b><h3>Analisamos e planejamos</h3><p>Organizamos as necessidades, definimos prioridades e indicamos caminhos possíveis para o projeto.</p></article>
+<article class="method-step"><b>ETAPA 03</b><h3>Desenvolvemos a solução</h3><p>Executamos o trabalho combinado, mantendo alinhamento durante o desenvolvimento e os ajustes.</p></article>
+<article class="method-step"><b>ETAPA 04</b><h3>Entregamos e orientamos</h3><p>Apresentamos a solução, orientamos sua utilização e alinhamos eventuais necessidades futuras.</p></article>
+</div></div></section>
+
+<section id="duvidas"><div class="container">
+<div class="section-head"><p class="kicker">DÚVIDAS FREQUENTES</p><h2>Algumas respostas para começar.</h2><p>Se sua dúvida não estiver aqui, entre em contato. Vamos conversar sobre o que você precisa.</p></div>
+<div class="faq-list">
+<article class="faq"><h3>A RP atende somente empresas?</h3><p>Não. Também trabalhamos com profissionais autônomos e prestadores de serviços que precisam fortalecer sua presença, organizar atividades ou desenvolver soluções para sua atuação profissional.</p></article>
+<article class="faq"><h3>Preciso contratar todos os serviços?</h3><p>Não. Você pode contratar uma solução pontual ou conversar sobre um conjunto de necessidades. O escopo é definido de acordo com o que faz sentido para seu momento.</p></article>
+<article class="faq"><h3>As soluções são personalizadas?</h3><p>Sim. Antes de propor um trabalho, buscamos entender o contexto, os objetivos e as necessidades. A solução é estruturada a partir dessa conversa.</p></article>
+<article class="faq"><h3>Como posso solicitar um orçamento?</h3><p>Entre em contato pelo WhatsApp e conte brevemente o que seu negócio faz e o que gostaria de melhorar. A partir dessas informações, podemos entender a demanda e conversar sobre os próximos passos.</p></article>
+<article class="faq"><h3>A RP trabalha com projetos pontuais e contínuos?</h3><p>Sim. Dependendo da necessidade, o trabalho pode ser uma entrega específica ou envolver etapas de desenvolvimento e acompanhamento. Isso é alinhado antes do início.</p></article>
+<article class="faq"><h3>Como sei qual solução é a mais adequada?</h3><p>Você não precisa chegar com tudo definido. Podemos começar entendendo seu cenário e identificando juntos quais necessidades devem ser priorizadas.</p></article>
+</div></div></section>
+
+<section id="contato"><div class="container"><div class="cta">
+<p class="kicker">VAMOS CONVERSAR?</p><h2>Seu negócio não precisa resolver tudo sozinho.</h2>
+<p>Conte para nós o que você faz, quais desafios está enfrentando ou o que gostaria de desenvolver. A partir dessa conversa, podemos encontrar um caminho para sua empresa avançar.</p>
+<a class="btn btn-primary" href="https://wa.me/5511978645795?text=Ol%C3%A1%21%20Conheci%20a%20Rossettini%20Prime%20pelo%20site%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer">Conversar com a Rossettini Prime ↗</a>
+</div></div></section>
 </main>
-
-<footer class="footer">
-  <div class="container foot">
-    <div><a href="#inicio" class="brand"><span class="brand-rp">RP</span><span class="brand-name">ROSSETTINI PRIME</span></a><p>Transformando empresas em marcas.</p></div>
-    <nav aria-label="Rodapé"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a><a href="#" data-whatsapp>WhatsApp</a></nav>
-  </div>
-  <p class="copy">© <span id="year">2026</span> Rossettini Prime. Todos os direitos reservados.</p>
-</footer>
-
-<a href="#" class="wa-float" data-whatsapp aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/></svg></a>
-
+<footer><div class="container">
+<div class="footer-top"><div><a class="brand" href="#inicio"><span class="brand-mark">RP</span><span>ROSSETTINI PRIME</span></a><p>Transformando empresas em marcas.</p></div>
+<nav class="footer-links"><a href="#sobre">Sobre</a><a href="#atuacao">Atuação</a><a href="#solucoes">Soluções</a><a href="#processo">Processo</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></div>
+<div class="copyright">© <span id="year"></span> Rossettini Prime. Todos os direitos reservados.</div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/5511978645795?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Rossettini%20Prime." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
 <script>
-/* ===== CONFIGURAÇÃO ===== */
-// WhatsApp oficial: país + DDD + número, só dígitos. Ex.: "5511978645795". Deixe vazio até ter o número.
-const WHATSAPP_NUMBER = "5511978645795";
-const WHATSAPP_MESSAGE = "Olá! Vim pelo site da Rossettini Prime e gostaria de conversar sobre um projeto.";
-
-// Redes sociais: preencha só com endereços oficiais. Vazio = não aparece.
-const SOCIALS = [
-  { name: "Instagram", url: "" },
-  // { name: "LinkedIn", url: "" },
-];
-
-/* ===== WhatsApp ===== */
-const waLinks = document.querySelectorAll("[data-whatsapp]");
-waLinks.forEach(a => {
-  a.addEventListener("click", e => {
-    e.preventDefault();
-    if (!WHATSAPP_NUMBER) {
-      alert("O número de WhatsApp ainda não foi configurado. Edite WHATSAPP_NUMBER no script.js.");
-      return;
-    }
-    const text = a.dataset.whatsapp || WHATSAPP_MESSAGE;
-    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
-  });
-});
-
-/* ===== Redes sociais (só as configuradas) ===== */
-const socialsEl = document.getElementById("socials");
-const active = SOCIALS.filter(s => s.url);
-if (active.length) {
-  active.forEach(s => {
-    const li = document.createElement("li");
-    const a = document.createElement("a");
-    a.href = s.url; a.textContent = s.name; a.target = "_blank"; a.rel = "noopener noreferrer";
-    li.appendChild(a); socialsEl.appendChild(li);
-  });
-} else socialsEl.remove();
-
-/* ===== Menu mobile ===== */
-const burger = document.getElementById("burger");
-const menu = document.getElementById("menu");
-const setMenu = open => {
-  menu.classList.toggle("open", open);
-  burger.setAttribute("aria-expanded", open);
-  burger.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
-};
-burger.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
-menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
-document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
-
-/* ===== Cabeçalho ao rolar ===== */
-const header = document.querySelector(".header");
-const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 10);
-onScroll();
-window.addEventListener("scroll", onScroll, { passive: true });
-
-/* ===== Animações de entrada ===== */
-const items = document.querySelectorAll(".head, .card, .project, .about > *, .steps li, .cta");
-items.forEach(el => el.classList.add("reveal"));
-if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
-  }, { threshold: 0.12 });
-  items.forEach(el => io.observe(el));
-} else items.forEach(el => el.classList.add("in"));
-
-/* ===== Ano do rodapé ===== */
-document.getElementById("year").textContent = new Date().getFullYear();
+const toggle=document.getElementById('menuToggle'),nav=document.getElementById('navLinks');
+toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰';});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';}));
+document.getElementById('year').textContent=new Date().getFullYear();
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}}),{threshold:.1});
+ document.querySelectorAll('.section-head,.pillar,.service,.method-step,.intro-grid,.audience-grid,.faq,.cta').forEach(el=>{el.classList.add('reveal');io.observe(el);});
+}
 </script>
 </body>
 </html>
